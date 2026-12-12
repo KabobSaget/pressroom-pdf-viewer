@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
-  - name: Help and frequently asked questions
-    url: https://kabobsaget.github.io/pressroom-pdf-viewer/#help
-    about: How to install, open local files, use read aloud and more.
+  - name: Pressroom PDF Viewer has moved. Report a problem there
+    url: https://github.com/KabobSaget/pressroom-pdf/issues/new/choose
+    about: The viewer now lives in the pressroom-pdf repository, which takes issues for both Pressroom apps.
   - name: Report a security vulnerability
-    url: https://github.com/KabobSaget/pressroom-pdf-viewer/security/policy
+    url: https://github.com/KabobSaget/pressroom-pdf/security/policy
     about: Please report security problems privately, not in a public issue.
