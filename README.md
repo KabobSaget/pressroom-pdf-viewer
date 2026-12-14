@@ -6,5 +6,6 @@ Pressroom PDF Viewer now lives in the **[pressroom-pdf](https://github.com/Kabob
 - **Download:** [viewer releases](https://github.com/KabobSaget/pressroom-pdf/releases?q=viewer&expanded=true)
 - **Report a problem or suggest a feature:** [pressroom-pdf issues](https://github.com/KabobSaget/pressroom-pdf/issues/new/choose)
 - **Update notes:** [CHANGELOG.md](https://github.com/KabobSaget/pressroom-pdf/blob/main/CHANGELOG.md)
+- **Code of conduct:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), shared with pressroom-pdf
 
 The old website address, `kabobsaget.github.io/pressroom-pdf-viewer`, forwards to the new one. Version 1.0.0 of the extension still links here; version 1.0.1 and later link to the new home.

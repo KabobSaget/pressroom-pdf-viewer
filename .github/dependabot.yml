@@ -1,0 +1,16 @@
+# Dependabot opens a pull request when one of the GitHub Actions used by the
+# website workflow (.github/workflows/pages.yml) has a new version.
+# This repository only forwards visitors to the new address, so there is
+# nothing else to keep up to date.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    commit-message:
+      prefix: "ci"
+    groups:
+      github-actions:
+        patterns: ["*"]
